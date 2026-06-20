@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "newchunks",
+  "version": "${version}",
+
+  "name": "NewChunks",
+  "description": "Detects completely new chunks using certain traits of them.",
+  "authors": [
+    "Cloudburst",
+    "StormyBytes"
+  ],
+
+  "license": "GPL-3.0",
+  "icon": "assets/newchunks/icon.png",
+
+  "environment": "client",
+  "entrypoints": {
+    "meteor": [
+      "newchunks.NewChunksAddon"
+    ]
+  },
+  "custom": {
+    "meteor-client:color": "85,255,85"
+  },
+  "depends": {
+    "java": ">=21",
+    "minecraft": "~${mc_version}",
+    "meteor-client": "*"
+  }
+}
