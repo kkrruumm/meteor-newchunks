@@ -38,6 +38,17 @@ This addon should appear under a `New Chunks` category in meteors UI.
 
 Red boxes mark chunks that are (most likely) newly generated; green boxes mark chunks that have (most likely) been loaded before. Only chunks within ~1024 blocks of the camera are drawn. It is a heuristic, so chunks with no fluids may never be classified.
 
+# There's a blob in the source tree!
+Yep. That's the gradle wrapper bootstrap jar, also included in the meteor-rejects source tree.
+
+Gradle publishes checksums for all of their jars [here](https://gradle.org/release-checksums/), so authenticity can be verified.
+
+The expected sha256 checksum is `2db75c40782f5e8ba1fc278a5574bab070adccb2d21ca5a6e5ed840888448046`.
+
 # License
 
 GPL-3.0, inherited from meteor-rejects.
+
+# Misc
+
+Have fun base hunting.
